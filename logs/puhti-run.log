@@ -1,0 +1,99 @@
+--- New Performance Test Run ---
+Running performance tests...
+
+Running performance test 1
+
+Starting direct loading the data to memory (numpy array)
+Memory usage at start: 2.17 GB
+Numpy array loaded to memory
+Memory usage before clean: 87.26 GB
+Starting to clean numpy array
+Finished cleaning numpy array
+clean_array took 25.76 seconds
+Memory usage at end: 79.82 GB
+np_direct_load_dem_to_memory took 269.74 seconds
+
+Calculating Min Max and Mean on numpy array (Serial)
+Memory usage before calculating statistics. Starting now on Min, Max: 79.82 GB
+Memory usage after calculating Max and Min: 79.82 GB
+Memory usage after calculating Mean: 79.82 GB
+Mean: 236.52, Max: 2223.25, Min: -68.05
+np_dem_stats took 94.13 seconds
+performance_test_1 took 368.56 seconds
+
+Running performance test 2
+
+Starting loading the data to memory with Dask
+Memory usage start: 12.39 GB
+Starting to load data to Numpy array in memory
+Numpy array loaded to memory
+Memory usage before clean: 86.88 GB
+Starting to clean numpy array
+Finished cleaning numpy array
+clean_array took 25.72 seconds
+Converting Numpy Array to Dask Array
+dask_load_dem_to_memory took 327.28 seconds
+
+Calculating Min Max and Mean with Dask (Parallel processing yay!!)
+Mean: 236.63, Max: 2223.25, Min: -68.05
+dask_dem_stats took 14.56 seconds
+performance_test_2 took 346.69 seconds
+
+Running performance test 3
+
+Starting loading the data to memory with Dask
+Memory usage start: 13.56 GB
+starting Lazy Loading
+dask_load_dem_to_memory took 0.67 seconds
+
+Calculating Min Max and Mean with Dask (Parallel processing yay!!)
+Mean: 236.63, Max: 2223.25, Min: -68.05
+dask_dem_stats took 491.80 seconds
+performance_test_3 took 492.53 seconds
+
+Running performance test 4
+
+Starting loading the data to memory with Dask
+Memory usage start: 28.27 GB
+Starting to load data to Numpy array in memory
+Numpy array loaded to memory
+Memory usage before clean: 101.65 GB
+Starting to clean numpy array
+Finished cleaning numpy array
+clean_array took 25.34 seconds
+Converting Numpy Array to Dask Array
+dask_load_dem_to_memory took 319.84 seconds
+
+Calculating Min Max and Mean with Dask (Parallel processing yay!!)
+Proceeding without persisted array
+Mean: 236.63, Max: 2223.25, Min: -68.05
+dask_dem_stats took 10.87 seconds
+performance_test_4 took 335.61 seconds
+
+Running performance test 5
+
+Starting loading the data to memory with Dask
+Memory usage start: 33.66 GB
+starting Lazy Loading
+dask_load_dem_to_memory took 0.63 seconds
+
+Calculating Min Max and Mean with Dask (Parallel processing yay!!)
+Proceeding without persisted array
+Mean: 236.63, Max: 2223.25, Min: -68.05
+dask_dem_stats took 737.67 seconds
+performance_test_5 took 738.46 seconds
+Performance tests completed successfully.
+run_performance_tests_without_logging took 2281.86 seconds
+Cluster: puhti
+State: RUNNING
+Nodes: 1
+Cores per node: 40
+CPU Utilized: 00:44:29
+CPU Efficiency: 2.88% of 1-01:44:00 core-walltime
+Job Wall-clock time: 00:38:36
+Memory Utilized: 160.85 GB
+Memory Efficiency: 53.62% of 300.00 GB
+Job consumed 45.03 CSC billing units based on following used resources
+CPU BU: 25.73
+Mem BU: 19.30
+WARNING: Efficiency statistics may be misleading for RUNNING jobs.

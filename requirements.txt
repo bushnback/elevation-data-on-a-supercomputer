@@ -1,0 +1,6 @@
+dask
+numpy
+psutil
+rasterio
+requests
+rioxarray
