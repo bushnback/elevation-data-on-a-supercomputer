@@ -23,7 +23,7 @@ These are the results from our report:
 - Our early jobs were killed for running out of memory because calculations made copies of the array. Changing the array in place fixed that.
 - Memory and processor cores were often over-allocated, so there is still a lot of room to improve.
 
-The output of three runs is in `logs/`. Timings vary a lot from run to run, so single runs won't match the summary exactly.
+The output of three runs is in `logs/`. Some of the test logs may be missing, and timings vary a lot from run to run, so these logs don't match the results above exactly. Treat the report's numbers as the final ones.
 
 ## Folders
 
