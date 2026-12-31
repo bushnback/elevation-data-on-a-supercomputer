@@ -518,5 +518,5 @@ COMMANDS = {
 if __name__ == "__main__":
     command = sys.argv[1] if len(sys.argv) > 1 else ""
     if command not in COMMANDS:
-        sys.exit("Usage: python dem_benchmark.py [" + " | ".join(COMMANDS) + "]")
+        sys.exit("Usage: python src/dem_benchmark.py [" + " | ".join(COMMANDS) + "]")
     COMMANDS[command]()

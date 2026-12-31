@@ -14,4 +14,5 @@ module load gdal
 module load geoconda
 module list
 
-srun python3 dem_benchmark.py tests
+# Submit from the top folder of the repo: sbatch jobs/puhti_job.sh
+srun python3 src/dem_benchmark.py tests

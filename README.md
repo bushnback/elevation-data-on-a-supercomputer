@@ -25,13 +25,19 @@ These are the results from our report:
 
 The output of three runs is in `logs/`. Timings vary a lot from run to run, so single runs won't match the summary exactly.
 
+## Folders
+
+- `src/`: the benchmark script
+- `jobs/`: the job settings for the supercomputer
+- `logs/`: output from three runs
+
 ## Running it
 
 1. Download the 1 second SRTM Hydrologically Enforced Digital Elevation Model (DEM-H) from [Geoscience Australia](https://pid.geoscience.gov.au/dataset/ga/72759).
 2. `pip install -r requirements.txt`
 3. Set `DEM_PATH` to the `.tif` file.
-4. Run `python dem_benchmark.py tests`. The other options are `info`, `mean` and `cities`.
+4. Run `python src/dem_benchmark.py tests`. The other options are `info`, `mean` and `cities`.
 
-The tests that load the whole file need well over 100 GB of memory. `run_job.sh` has the job settings we used on Puhti.
+The tests that load the whole file need well over 100 GB of memory. `jobs/puhti_job.sh` has the job settings we used on Puhti.
 
 This is course code, kept as it was apart from a small tidy-up. The tidied version hasn't been run again on the full file.
